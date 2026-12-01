@@ -5,9 +5,9 @@ class Solution {
         GenerateSubsets(0,nums);
         return res;
     }
-    private void GenerateSubsets(int ind, int[] nums){
+    private void GenerateSubsets(int index, int[] nums){
         res.add(new ArrayList<>(temp));
-        for(int i = ind ; i < nums.length ; i++){
+        for(int i = index; i < nums.length; i++){
             temp.add(nums[i]);
             GenerateSubsets(i+1,nums);
             temp.remove(temp.size()-1);
